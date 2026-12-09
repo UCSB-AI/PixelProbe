@@ -1,0 +1,22 @@
+# Benchmark data (downloaded with scripts/setup_data.sh)
+/data/
+
+# Model weights, caches, outputs
+/weights/
+/hf_cache/
+/third_party/
+/outputs/
+/results/
+/logs/
+/.tmp_build/
+
+# Credentials
+.env
+.env.*
+
+# Python / OS
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store

@@ -1,0 +1,9 @@
+# Scoring, data checks and data download (CPU). Inference envs: scripts/setup_env.sh.
+numpy
+pillow
+pyyaml
+sympy
+opencv-python-headless
+huggingface_hub
+anthropic            # default answer-box reader (Claude); needs ANTHROPIC_API_KEY
+
