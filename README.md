@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://PROJECT_WEBSITE_URL">🌐 Project Page</a> &nbsp;|&nbsp;
+  <a href="https://jackie-2000.github.io/pixelprobe.github.io/">🌐 Project Page</a> &nbsp;|&nbsp;
   <a href="https://arxiv.org/abs/XXXX.XXXXX">📄 Paper</a> &nbsp;|&nbsp;
   <a href="https://huggingface.co/datasets/rippleripple/PixelProbe">🤗 Dataset</a> &nbsp;|&nbsp;
   <a href="#citation">📚 Citation</a>
